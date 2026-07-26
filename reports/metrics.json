@@ -1,0 +1,16 @@
+{
+  "eda": {
+    "total_revenue": 40928043.129999995,
+    "avg_daily_revenue": 1136890.0869444448,
+    "top_category": "Electronics",
+    "top_store": "Store_A_Flagship",
+    "promo_lift_pct": 43.21619793252716
+  },
+  "model": {
+    "mae": 203.29491857647662,
+    "rmse": 323.16989937819193,
+    "r2": 0.8697861815127472,
+    "top_feature": "rolling_7_mean",
+    "test_period_days": 90
+  }
+}
